@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
 
 ![Jana Abdulkarim | JA Personal Banner](assets/header.png)
@@ -68,13 +68,19 @@ Collaborative workplace wellbeing platform featuring burnout assessment, analyti
 
 <td width="33%" valign="top">
 
-<img src="assets/data-project.png" alt="Data Analytics illustration" width="100%"/>
+<a href="https://github.com/janaabdulkarim-stack/IBM-HR-Analytics-Employee-Attrition">
+<img src="assets/data-project.png" alt="IBM HR Analytics" width="100%"/>
+</a>
 
-<b>Data Analytics</b>
+<b>IBM HR Analytics – Employee Attrition Analysis</b>
 
-A space for documented data analysis and visualization projects.
+An exploratory data analysis project examining employee attrition patterns and identifying factors associated with employee turnover.
 
-<sub>Projects to be added</sub>
+<sub>Python · Pandas · Jupyter Notebook</sub>
+
+<p>
+<a href="https://github.com/janaabdulkarim-stack/IBM-HR-Analytics-Employee-Attrition">View Project →</a>
+</p>
 
 </td>
 
