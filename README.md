@@ -51,10 +51,10 @@ My main interests are **data analytics**, **web development**, and **project man
 <td width="33%" valign="top">
 
 <a href="https://github.com/janaabdulkarim-stack/haseen-project">
-<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/haseen-project/main/haseen-github-showcase/assets/home.png" alt="Hassin Cloud Clinic" width="100%"/>
+<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/haseen-project/main/haseen-github-showcase/assets/home.png" alt="Haseen Cloud Clinic" width="100%"/>
 </a>
 
-<b>Hassin | Cloud Clinic</b>
+**Haseen | Cloud Clinic**
 
 Collaborative workplace wellbeing platform featuring burnout assessment, analytics, and digital support services.
 
@@ -72,7 +72,7 @@ Collaborative workplace wellbeing platform featuring burnout assessment, analyti
 <img src="assets/data-project.png" alt="IBM HR Analytics" width="100%"/>
 </a>
 
-<b>IBM HR Analytics – Employee Attrition Analysis</b>
+**IBM HR Analytics – Employee Attrition Analysis**
 
 An exploratory data analysis project examining employee attrition patterns and identifying factors associated with employee turnover.
 
@@ -86,13 +86,21 @@ An exploratory data analysis project examining employee attrition patterns and i
 
 <td width="33%" valign="top">
 
-<img src="assets/web-project.png" alt="Web Development illustration" width="100%"/>
+<a href="https://github.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions">
+<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions/main/assets/homepage.png" alt="CarboTech Project" width="100%"/>
+</a>
 
-<b>Web Development</b>
+**CarboTech – Greenhouse Gas Emissions Platform**
 
-A space for practical, user-focused web applications.
+An AI-powered platform for analyzing greenhouse gas emissions, visualizing historical trends, classifying emission levels, and predicting future emissions.
 
-<sub>Projects to be added</sub>
+<sub>Laravel · PHP · Python · MySQL · Random Forest · K-Means</sub>
+
+**Model Performance:** R² = 0.9041
+
+<p>
+<a href="https://github.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions">View Project →</a>
+</p>
 
 </td>
 </tr>
