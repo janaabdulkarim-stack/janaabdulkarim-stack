@@ -44,6 +44,7 @@ My main interests are **data analytics**, **web development**, and **project man
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
 
+
 ## Featured Work
 
 <table>
@@ -54,7 +55,7 @@ My main interests are **data analytics**, **web development**, and **project man
 <img src="https://raw.githubusercontent.com/janaabdulkarim-stack/haseen-project/main/haseen-github-showcase/assets/home.png" alt="Haseen Cloud Clinic" width="100%"/>
 </a>
 
-**Haseen | Cloud Clinic**
+<b>Haseen | Cloud Clinic</b>
 
 Collaborative workplace wellbeing platform featuring burnout assessment, analytics, and digital support services.
 
@@ -69,14 +70,14 @@ Collaborative workplace wellbeing platform featuring burnout assessment, analyti
 <td width="33%" valign="top">
 
 <a href="https://github.com/janaabdulkarim-stack/IBM-HR-Analytics-Employee-Attrition">
-<img src="assets/data-project.png" alt="IBM HR Analytics" width="100%"/>
+<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/IBM-HR-Analytics-Employee-Attrition/main/power-bi/power-bi/Dashbourd.png" alt="IBM HR Analytics Dashboard" width="100%"/>
 </a>
 
-**IBM HR Analytics – Employee Attrition Analysis**
+<b>IBM HR Analytics – Employee Attrition Analysis</b>
 
-An exploratory data analysis project examining employee attrition patterns and identifying factors associated with employee turnover.
+An end-to-end data analysis project exploring employee attrition patterns and presenting key workforce insights through an interactive Power BI dashboard.
 
-<sub>Python · Pandas · Jupyter Notebook</sub>
+<sub>Python · Pandas · Jupyter Notebook · Power BI</sub>
 
 <p>
 <a href="https://github.com/janaabdulkarim-stack/IBM-HR-Analytics-Employee-Attrition">View Project →</a>
@@ -90,13 +91,13 @@ An exploratory data analysis project examining employee attrition patterns and i
 <img src="https://raw.githubusercontent.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions/main/assets/homepage.png.png" alt="CarboTech Project" width="100%"/>
 </a>
 
-**CarboTech – Greenhouse Gas Emissions Platform**
+<b>CarboTech – Greenhouse Gas Emissions Platform</b>
 
 An AI-powered platform for analyzing greenhouse gas emissions, visualizing historical trends, classifying emission levels, and predicting future emissions.
 
 <sub>Laravel · PHP · Python · MySQL · Random Forest · K-Means</sub>
 
-**Model Performance:** R² = 0.9041
+<b>Model Performance:</b> R² = 0.9041
 
 <p>
 <a href="https://github.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions">View Project →</a>
@@ -106,7 +107,7 @@ An AI-powered platform for analyzing greenhouse gas emissions, visualizing histo
 </tr>
 </table>
 
----
+
 
 ## Currently Exploring
 
