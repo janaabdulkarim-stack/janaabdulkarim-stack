@@ -87,7 +87,7 @@ An exploratory data analysis project examining employee attrition patterns and i
 <td width="33%" valign="top">
 
 <a href="https://github.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions">
-<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions/main/assets/homepage.png" alt="CarboTech Project" width="100%"/>
+<img src="https://raw.githubusercontent.com/janaabdulkarim-stack/CarboTech-Greenhouse-Gas-Emissions/main/assets/homepage.png.png" alt="CarboTech Project" width="100%"/>
 </a>
 
 **CarboTech – Greenhouse Gas Emissions Platform**
